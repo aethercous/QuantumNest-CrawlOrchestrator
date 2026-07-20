@@ -1,4 +1,4 @@
-# QuantumNest-CrawlOrchestrator
+# smart-site-crawler
 
 Goal-driven BFS crawler with LLM link prioritization.
 

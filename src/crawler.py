@@ -7,7 +7,7 @@ def same_host(a: str, b: str) -> bool:
     return urlparse(a).netloc == urlparse(b).netloc
 
 def fetch_page(url: str) -> tuple[str, list[str]]:
-    with httpx.Client(follow_redirects=True, timeout=30.0, headers={"User-Agent": "QuantumNest-CrawlOrchestrator/1.0"}) as c:
+    with httpx.Client(follow_redirects=True, timeout=30.0, headers={"User-Agent": "smart-site-crawler/1.0"}) as c:
         r = c.get(url)
         r.raise_for_status()
         html = r.text

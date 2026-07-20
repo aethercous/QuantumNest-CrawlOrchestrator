@@ -1,4 +1,4 @@
-# Directions — QuantumNest-CrawlOrchestrator
+# Directions — smart-site-crawler
 
 ## What this is
 BFS site crawler orchestrated by an LLM that ranks which discovered links to follow next based on a goal.
